@@ -1,0 +1,33 @@
+{
+  "appName": "Movies App",
+  "skipToContent": "Skip to content",
+  "nav": {
+    "search": "Search",
+    "admin": "Admin",
+    "login": "Log in",
+    "signup": "Sign up"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "label": "Theme",
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "actions": {
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save changes"
+  },
+  "notifications": {
+    "label": "Notifications",
+    "empty": "No notifications yet.",
+    "markRead": "Mark as read",
+    "unreadCount_one": "{{count}} unread notification",
+    "unreadCount_other": "{{count}} unread notifications"
+  }
+}

@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest==9.1.1
+pytest-django==4.12.0
+requests-mock==1.12.1
+mongomock==4.3.0
+ruff==0.15.20

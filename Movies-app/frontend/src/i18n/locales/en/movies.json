@@ -1,0 +1,37 @@
+{
+  "home": {
+    "title": "Find your next movie",
+    "subtitle": "Search, review, and download movies.",
+    "searchCta": "Search movies",
+    "latestHeading": "Latest additions"
+  },
+  "search": {
+    "title": "Search movies",
+    "titlePlaceholder": "Search for movies",
+    "yearPlaceholder": "Year",
+    "submit": "Search",
+    "searching": "Searching…",
+    "noResults": "No movies found for “{{query}}”.",
+    "failed": "Search failed. Please try again.",
+    "noPoster": "No poster"
+  },
+  "detail": {
+    "notFound": "Movie not found.",
+    "loading": "Loading…",
+    "ratingLabel": "Average rating {{rating}} out of 5, from {{count}} reviews",
+    "reviewsHeading": "Reviews",
+    "downloadsHeading": "Downloads",
+    "loginToDownload": "Log in to download",
+    "loginToReview": "Log in",
+    "loginToReviewSuffix": "to leave a review.",
+    "yourRating": "Your rating",
+    "starLabel_one": "{{count}} star",
+    "starLabel_other": "{{count}} stars",
+    "commentPlaceholder": "Share your thoughts on this movie…",
+    "postReview": "Post review",
+    "posting": "Posting…",
+    "noReviews": "No reviews yet. Be the first!",
+    "loadingReviews": "Loading reviews…",
+    "download": "Download"
+  }
+}

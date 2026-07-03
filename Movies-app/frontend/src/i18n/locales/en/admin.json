@@ -1,0 +1,40 @@
+{
+  "title": "Admin",
+  "tabs": {
+    "movies": "Movies",
+    "users": "Users",
+    "feedback": "Feedback"
+  },
+  "movies": {
+    "addTitle": "Add movie",
+    "editTitle": "Edit movie",
+    "titleField": "Title",
+    "year": "Release year",
+    "trailer": "Trailer YouTube key",
+    "poster": "Poster URL",
+    "description": "Description",
+    "add": "Add movie",
+    "loading": "Loading movies…",
+    "tableTitle": "Title",
+    "tableYear": "Year",
+    "tableRating": "Rating",
+    "tableSource": "Source",
+    "sourceTmdb": "TMDB",
+    "sourceManual": "Manual",
+    "confirmDelete": "Delete this movie? This cannot be undone."
+  },
+  "users": {
+    "loading": "Loading users…",
+    "tableEmail": "Email",
+    "tableName": "Name",
+    "tableActive": "Active",
+    "tableAdmin": "Admin",
+    "confirmDelete": "Delete this user account? This cannot be undone."
+  },
+  "feedback": {
+    "loading": "Loading feedback…",
+    "noReviews": "No reviews yet.",
+    "hide": "Hide",
+    "unhide": "Unhide"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Administration",
+  "tabs": {
+    "movies": "Films",
+    "users": "Utilisateurs",
+    "feedback": "Retours"
+  },
+  "movies": {
+    "addTitle": "Ajouter un film",
+    "editTitle": "Modifier le film",
+    "titleField": "Titre",
+    "year": "Année de sortie",
+    "trailer": "Clé YouTube de la bande-annonce",
+    "poster": "URL de l'affiche",
+    "description": "Description",
+    "add": "Ajouter un film",
+    "loading": "Chargement des films…",
+    "tableTitle": "Titre",
+    "tableYear": "Année",
+    "tableRating": "Note",
+    "tableSource": "Source",
+    "sourceTmdb": "TMDB",
+    "sourceManual": "Manuel",
+    "confirmDelete": "Supprimer ce film ? Cette action est irréversible."
+  },
+  "users": {
+    "loading": "Chargement des utilisateurs…",
+    "tableEmail": "E-mail",
+    "tableName": "Nom",
+    "tableActive": "Actif",
+    "tableAdmin": "Administrateur",
+    "confirmDelete": "Supprimer ce compte utilisateur ? Cette action est irréversible."
+  },
+  "feedback": {
+    "loading": "Chargement des retours…",
+    "noReviews": "Pas encore d'avis.",
+    "hide": "Masquer",
+    "unhide": "Afficher"
+  }
+}

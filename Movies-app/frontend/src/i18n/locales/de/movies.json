@@ -1,0 +1,37 @@
+{
+  "home": {
+    "title": "Finde deinen nächsten Film",
+    "subtitle": "Suche, bewerte und lade Filme herunter.",
+    "searchCta": "Filme suchen",
+    "latestHeading": "Neu hinzugefügt"
+  },
+  "search": {
+    "title": "Filme suchen",
+    "titlePlaceholder": "Filme suchen",
+    "yearPlaceholder": "Jahr",
+    "submit": "Suchen",
+    "searching": "Suche läuft…",
+    "noResults": "Keine Filme gefunden für „{{query}}“.",
+    "failed": "Suche fehlgeschlagen. Bitte erneut versuchen.",
+    "noPoster": "Kein Poster"
+  },
+  "detail": {
+    "notFound": "Film nicht gefunden.",
+    "loading": "Wird geladen…",
+    "ratingLabel": "Durchschnittliche Bewertung {{rating}} von 5, aus {{count}} Bewertungen",
+    "reviewsHeading": "Bewertungen",
+    "downloadsHeading": "Downloads",
+    "loginToDownload": "Zum Herunterladen anmelden",
+    "loginToReview": "Anmelden",
+    "loginToReviewSuffix": "um eine Bewertung abzugeben.",
+    "yourRating": "Deine Bewertung",
+    "starLabel_one": "{{count}} Stern",
+    "starLabel_other": "{{count}} Sterne",
+    "commentPlaceholder": "Teile deine Meinung zu diesem Film…",
+    "postReview": "Bewertung veröffentlichen",
+    "posting": "Wird veröffentlicht…",
+    "noReviews": "Noch keine Bewertungen. Sei die/der Erste!",
+    "loadingReviews": "Bewertungen werden geladen…",
+    "download": "Herunterladen"
+  }
+}

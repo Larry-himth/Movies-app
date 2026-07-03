@@ -1,0 +1,40 @@
+{
+  "title": "Administração",
+  "tabs": {
+    "movies": "Filmes",
+    "users": "Usuários",
+    "feedback": "Comentários"
+  },
+  "movies": {
+    "addTitle": "Adicionar filme",
+    "editTitle": "Editar filme",
+    "titleField": "Título",
+    "year": "Ano de lançamento",
+    "trailer": "Chave do trailer no YouTube",
+    "poster": "URL do pôster",
+    "description": "Descrição",
+    "add": "Adicionar filme",
+    "loading": "Carregando filmes…",
+    "tableTitle": "Título",
+    "tableYear": "Ano",
+    "tableRating": "Avaliação",
+    "tableSource": "Origem",
+    "sourceTmdb": "TMDB",
+    "sourceManual": "Manual",
+    "confirmDelete": "Excluir este filme? Esta ação não pode ser desfeita."
+  },
+  "users": {
+    "loading": "Carregando usuários…",
+    "tableEmail": "E-mail",
+    "tableName": "Nome",
+    "tableActive": "Ativo",
+    "tableAdmin": "Administrador",
+    "confirmDelete": "Excluir esta conta de usuário? Esta ação não pode ser desfeita."
+  },
+  "feedback": {
+    "loading": "Carregando comentários…",
+    "noReviews": "Ainda não há avaliações.",
+    "hide": "Ocultar",
+    "unhide": "Mostrar"
+  }
+}

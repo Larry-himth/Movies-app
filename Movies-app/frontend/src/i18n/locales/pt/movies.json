@@ -1,0 +1,37 @@
+{
+  "home": {
+    "title": "Encontre seu próximo filme",
+    "subtitle": "Busque, avalie e baixe filmes.",
+    "searchCta": "Buscar filmes",
+    "latestHeading": "Adicionados recentemente"
+  },
+  "search": {
+    "title": "Buscar filmes",
+    "titlePlaceholder": "Buscar filmes",
+    "yearPlaceholder": "Ano",
+    "submit": "Buscar",
+    "searching": "Buscando…",
+    "noResults": "Nenhum filme encontrado para “{{query}}”.",
+    "failed": "A busca falhou. Tente novamente.",
+    "noPoster": "Sem pôster"
+  },
+  "detail": {
+    "notFound": "Filme não encontrado.",
+    "loading": "Carregando…",
+    "ratingLabel": "Avaliação média {{rating}} de 5, com base em {{count}} avaliações",
+    "reviewsHeading": "Avaliações",
+    "downloadsHeading": "Downloads",
+    "loginToDownload": "Entre para baixar",
+    "loginToReview": "Entre",
+    "loginToReviewSuffix": "para deixar uma avaliação.",
+    "yourRating": "Sua avaliação",
+    "starLabel_one": "{{count}} estrela",
+    "starLabel_other": "{{count}} estrelas",
+    "commentPlaceholder": "Compartilhe sua opinião sobre este filme…",
+    "postReview": "Publicar avaliação",
+    "posting": "Publicando…",
+    "noReviews": "Ainda não há avaliações. Seja o primeiro!",
+    "loadingReviews": "Carregando avaliações…",
+    "download": "Baixar"
+  }
+}

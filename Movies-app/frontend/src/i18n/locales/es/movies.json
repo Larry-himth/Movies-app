@@ -1,0 +1,37 @@
+{
+  "home": {
+    "title": "Encuentra tu próxima película",
+    "subtitle": "Busca, reseña y descarga películas.",
+    "searchCta": "Buscar películas",
+    "latestHeading": "Añadidas recientemente"
+  },
+  "search": {
+    "title": "Buscar películas",
+    "titlePlaceholder": "Buscar películas",
+    "yearPlaceholder": "Año",
+    "submit": "Buscar",
+    "searching": "Buscando…",
+    "noResults": "No se encontraron películas para “{{query}}”.",
+    "failed": "La búsqueda falló. Inténtalo de nuevo.",
+    "noPoster": "Sin póster"
+  },
+  "detail": {
+    "notFound": "Película no encontrada.",
+    "loading": "Cargando…",
+    "ratingLabel": "Calificación promedio {{rating}} de 5, de {{count}} reseñas",
+    "reviewsHeading": "Reseñas",
+    "downloadsHeading": "Descargas",
+    "loginToDownload": "Inicia sesión para descargar",
+    "loginToReview": "Inicia sesión",
+    "loginToReviewSuffix": "para dejar una reseña.",
+    "yourRating": "Tu calificación",
+    "starLabel_one": "{{count}} estrella",
+    "starLabel_other": "{{count}} estrellas",
+    "commentPlaceholder": "Comparte tu opinión sobre esta película…",
+    "postReview": "Publicar reseña",
+    "posting": "Publicando…",
+    "noReviews": "Aún no hay reseñas. ¡Sé el primero!",
+    "loadingReviews": "Cargando reseñas…",
+    "download": "Descargar"
+  }
+}

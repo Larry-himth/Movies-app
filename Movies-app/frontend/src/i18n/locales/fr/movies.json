@@ -1,0 +1,37 @@
+{
+  "home": {
+    "title": "Trouvez votre prochain film",
+    "subtitle": "Recherchez, notez et téléchargez des films.",
+    "searchCta": "Rechercher des films",
+    "latestHeading": "Derniers ajouts"
+  },
+  "search": {
+    "title": "Rechercher des films",
+    "titlePlaceholder": "Rechercher des films",
+    "yearPlaceholder": "Année",
+    "submit": "Rechercher",
+    "searching": "Recherche…",
+    "noResults": "Aucun film trouvé pour « {{query}} ».",
+    "failed": "La recherche a échoué. Veuillez réessayer.",
+    "noPoster": "Pas d'affiche"
+  },
+  "detail": {
+    "notFound": "Film introuvable.",
+    "loading": "Chargement…",
+    "ratingLabel": "Note moyenne {{rating}} sur 5, pour {{count}} avis",
+    "reviewsHeading": "Avis",
+    "downloadsHeading": "Téléchargements",
+    "loginToDownload": "Connectez-vous pour télécharger",
+    "loginToReview": "Connectez-vous",
+    "loginToReviewSuffix": "pour laisser un avis.",
+    "yourRating": "Votre note",
+    "starLabel_one": "{{count}} étoile",
+    "starLabel_other": "{{count}} étoiles",
+    "commentPlaceholder": "Partagez votre avis sur ce film…",
+    "postReview": "Publier l'avis",
+    "posting": "Publication…",
+    "noReviews": "Pas encore d'avis. Soyez le premier !",
+    "loadingReviews": "Chargement des avis…",
+    "download": "Télécharger"
+  }
+}

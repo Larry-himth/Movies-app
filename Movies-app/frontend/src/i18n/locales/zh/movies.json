@@ -1,0 +1,37 @@
+{
+  "home": {
+    "title": "寻找你的下一部电影",
+    "subtitle": "搜索、评价并下载电影。",
+    "searchCta": "搜索电影",
+    "latestHeading": "最新上架"
+  },
+  "search": {
+    "title": "搜索电影",
+    "titlePlaceholder": "搜索电影",
+    "yearPlaceholder": "年份",
+    "submit": "搜索",
+    "searching": "正在搜索…",
+    "noResults": "未找到与“{{query}}”相关的电影。",
+    "failed": "搜索失败，请重试。",
+    "noPoster": "暂无海报"
+  },
+  "detail": {
+    "notFound": "未找到该电影。",
+    "loading": "加载中…",
+    "ratingLabel": "平均评分 {{rating}} / 5，共 {{count}} 条评价",
+    "reviewsHeading": "评价",
+    "downloadsHeading": "下载",
+    "loginToDownload": "登录后下载",
+    "loginToReview": "登录",
+    "loginToReviewSuffix": "以发表评价。",
+    "yourRating": "你的评分",
+    "starLabel_one": "{{count}} 星",
+    "starLabel_other": "{{count}} 星",
+    "commentPlaceholder": "分享你对这部电影的看法…",
+    "postReview": "发布评价",
+    "posting": "发布中…",
+    "noReviews": "暂无评价，快来抢占第一条吧！",
+    "loadingReviews": "正在加载评价…",
+    "download": "下载"
+  }
+}

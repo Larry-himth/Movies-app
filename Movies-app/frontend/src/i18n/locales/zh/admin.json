@@ -1,0 +1,40 @@
+{
+  "title": "管理",
+  "tabs": {
+    "movies": "电影",
+    "users": "用户",
+    "feedback": "反馈"
+  },
+  "movies": {
+    "addTitle": "添加电影",
+    "editTitle": "编辑电影",
+    "titleField": "标题",
+    "year": "上映年份",
+    "trailer": "预告片 YouTube 密钥",
+    "poster": "海报链接",
+    "description": "简介",
+    "add": "添加电影",
+    "loading": "正在加载电影…",
+    "tableTitle": "标题",
+    "tableYear": "年份",
+    "tableRating": "评分",
+    "tableSource": "来源",
+    "sourceTmdb": "TMDB",
+    "sourceManual": "手动添加",
+    "confirmDelete": "确定要删除这部电影吗？此操作无法撤销。"
+  },
+  "users": {
+    "loading": "正在加载用户…",
+    "tableEmail": "邮箱",
+    "tableName": "姓名",
+    "tableActive": "启用",
+    "tableAdmin": "管理员",
+    "confirmDelete": "确定要删除此用户账号吗？此操作无法撤销。"
+  },
+  "feedback": {
+    "loading": "正在加载反馈…",
+    "noReviews": "暂无评价。",
+    "hide": "隐藏",
+    "unhide": "显示"
+  }
+}

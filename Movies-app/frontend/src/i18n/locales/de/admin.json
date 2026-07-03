@@ -1,0 +1,40 @@
+{
+  "title": "Verwaltung",
+  "tabs": {
+    "movies": "Filme",
+    "users": "Benutzer",
+    "feedback": "Feedback"
+  },
+  "movies": {
+    "addTitle": "Film hinzufügen",
+    "editTitle": "Film bearbeiten",
+    "titleField": "Titel",
+    "year": "Erscheinungsjahr",
+    "trailer": "YouTube-Schlüssel des Trailers",
+    "poster": "Poster-URL",
+    "description": "Beschreibung",
+    "add": "Film hinzufügen",
+    "loading": "Filme werden geladen…",
+    "tableTitle": "Titel",
+    "tableYear": "Jahr",
+    "tableRating": "Bewertung",
+    "tableSource": "Quelle",
+    "sourceTmdb": "TMDB",
+    "sourceManual": "Manuell",
+    "confirmDelete": "Diesen Film löschen? Dies kann nicht rückgängig gemacht werden."
+  },
+  "users": {
+    "loading": "Benutzer werden geladen…",
+    "tableEmail": "E-Mail",
+    "tableName": "Name",
+    "tableActive": "Aktiv",
+    "tableAdmin": "Administrator",
+    "confirmDelete": "Dieses Benutzerkonto löschen? Dies kann nicht rückgängig gemacht werden."
+  },
+  "feedback": {
+    "loading": "Feedback wird geladen…",
+    "noReviews": "Noch keine Bewertungen.",
+    "hide": "Ausblenden",
+    "unhide": "Einblenden"
+  }
+}
